@@ -38,7 +38,7 @@ about:
   summary: This package provides convenient utilities and data to write a sphinx config file.
   license: MIT
   license_file: LICENSE
-  homepage: https://github.com/Carreau/intersphinx_registry
+  homepage: https://github.com/Quansight-Labs/intersphinx_registry
 
 extra:
   recipe-maintainers:
